@@ -413,7 +413,7 @@ This project is intended as an engineering demonstration.
 
 ## 👨‍💻 Author
 
-**Arpit Girdhar**
+Vishal Ray
 
 B.Tech Computer Science \& Engineering  
 Bennett University
