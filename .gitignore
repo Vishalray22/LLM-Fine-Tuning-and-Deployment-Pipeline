@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.venv/
+venv/
+
+# Training outputs / checkpoints
+train/outputs/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
